@@ -10,6 +10,12 @@ to calculate a pssm matrix that is then use to predict the secondary structure.
 
 For 72,016 (~66%) of 109,413 could a PSSM file be calculated. 
 
+### silencer blast
+3184 silencer sequences with sec. structure. were used as query
+this results in 131 hits
+cat ss_blast.out |awk '{print $2}' |sort -u |wc -l
+cat ss_blast.out |awk '{print $2}' |sort -u  > blast_hits.txt
 
+### similarity analysis and clustering
 
 
