@@ -22,7 +22,7 @@ upper tail is defined as mean+3*standard deviation
  - After filtering  6,323 pairs remain with 1,705 query sequences and 307 hits.
 The dataset was clustered by mcl (default parameters) which resulted in 108 clusters.
 After manual investigation of each cluster to remove false positive clusters by annotation (e.g. hits are ribosomal protein etc...) 40 clusters were kept for further analysis.
-  Out of 40 clusters 3 show similarity to MvaT sequence structure and the other 37 to H-NS.
+  Out of 40 clusters 5 show similarity to MvaT sequence structure, 3 to LSR2 and the other 32 to H-NS.
 
 ### similarity analysis and clustering
 
