@@ -10,11 +10,19 @@ to calculate a pssm matrix that is then use to predict the secondary structure.
 
 For 72,016 (~66%) of 109,413 could a PSSM file be calculated. 
 
-### silencer blast
-3184 silencer sequences with sec. structure. were used as query
-this results in 131 hits
-cat ss_blast.out |awk '{print $2}' |sort -u |wc -l
-cat ss_blast.out |awk '{print $2}' |sort -u  > blast_hits.txt
+### Usearch Result:
+3,184 query sequences as protein secondary structure format agains 72,016 Cyanos sequences
+   -> 7,855,657 pairs with identity >=70%
+   -> 3,184 query sequences have a hit in 61,505 Cyanos
+filter application:
+to remove most of the false positives following filter was applied:
+pairs that show an alignment to sequences length ratio of <90 were removed!
+Identity was normalized by aln to seq length ratio (ident * ratio) and the upper tail of the distribution was kept.
+upper tail is defined as mean+3*standard deviation
+ - After filtering  6,323 pairs remain with 1,705 query sequences and 307 hits.
+The dataset was clustered by mcl (default parameters) which resulted in 108 clusters.
+After manual investigation of each cluster to remove false positive clusters by annotation (e.g. hits are ribosomal protein etc...) 40 clusters were kept for further analysis.
+  Out of 40 clusters 3 show similarity to MvaT sequence structure and the other 37 to H-NS.
 
 ### similarity analysis and clustering
 
