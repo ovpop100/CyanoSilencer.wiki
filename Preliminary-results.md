@@ -26,6 +26,7 @@ After manual investigation of each cluster to remove false positive clusters by 
 Out of 40 clusters 5 show similarity to MvaT sequence structure, 4 to LSR2 and the other 31 to H-NS.
 
 Number of candidate sequences for each putative silencer type:
+
 H-NS: 49
 
 MvaT: 17 (12 different sequences 5 are paralogs)
