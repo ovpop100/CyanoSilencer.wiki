@@ -23,7 +23,14 @@ upper tail is defined as mean+3*standard deviation
 The dataset was clustered by mcl (default parameters) which resulted in 108 clusters.
 After manual investigation of each cluster to remove false positive clusters by annotation (e.g. hits are ribosomal protein etc...) 40 clusters were kept for further analysis.
   Out of 40 clusters 5 show similarity to MvaT sequence structure, 4 to LSR2 and the other 31 to H-NS.
+Number of candidate sequences for each putative silencer type:
+H-NS: 49
+MvaT: 17 (12 different sequences 5 are paralogs)
+LSR2: 4
+### orthologs search:
+all silencer candidates are used to find putative orthologs in prokaryotes
 
-### similarity analysis and clustering
+
+
 
 
