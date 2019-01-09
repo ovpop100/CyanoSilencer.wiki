@@ -36,6 +36,25 @@ LSR2: 4
 ### orthologs search:
 all silencer candidates are used to find putative orthologs in prokaryotes
 
+search is done using blastp
+
+blastp -db /mnt/data_shared/ncbi_nr/nr -query subSet_CyanoHns.fasta -evalue 0.005 -outfmt 6 -out hnsBlastP.out -num_threads 60&
+
+blastp -db /mnt/data_shared/ncbi_nr/nr -query subSet_CyanoMVAT.fasta -evalue 0.005 -outfmt 6 -out mvatBlastP.out -num_threads 60&
+
+blastp -db /mnt/data_shared/ncbi_nr/nr -query subSet_CyanoLSR2.fasta -evalue 0.005 -outfmt 6 -out LSR2BlastP.out -num_threads 60&
+
+Results are filtered by identity and alignment length:
+
+cat hnsBlastP.out |awk '{if($3>=25 && $4>=90) print $2}' |sort -u >testHNS.tmp
+
+number of homologous sequences:
+
+ 3231 testHNS.tmp
+
+  262 testLSR.tmp
+
+ 1707 testMVAT.tmp
 
 
 
