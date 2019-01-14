@@ -56,6 +56,10 @@ number of homologous sequences:
 
  1707 testMVAT.tmp
 
+#### Filter out only homologs in Cyano
+Check the taxonomy annotation for the homologous hits and remove all non Cyanobacterial sequences.
+
+
 
 
 
