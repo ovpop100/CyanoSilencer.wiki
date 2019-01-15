@@ -46,18 +46,37 @@ blastp -db /mnt/data_shared/ncbi_nr/nr -query subSet_CyanoLSR2.fasta -evalue 0.0
 
 Results are filtered by identity and alignment length:
 
-cat hnsBlastP.out |awk '{if($3>=25 && $4>=90) print $2}' |sort -u >testHNS.tmp
+cat hnsBlastP.out |awk '{if($3>=25 && $4>=90) print $1"\n"$2}' |sort -u >testHNS.tmp
 
 number of homologous sequences:
 
- 3231 testHNS.tmp
+ 3270 testHNS.tmp
 
   262 testLSR.tmp
 
- 1707 testMVAT.tmp
+ 1723 testMVAT.tmp
+
+#### extract fasta sequence with function annotation and taxonomy id
 
 #### Filter out only homologs in Cyano
-Check the taxonomy annotation for the homologous hits and remove all non Cyanobacterial sequences.
+Check the taxonomy annotation for the homologous hits and remove all non Cyanobacterial sequences as well as all sequences with length >200 amino acids
+
+testHNS_CyanoOnly.fasta:558
+
+testLSR_CyanoOnly.fasta:48
+
+testMVAT_CyanoOnly.fasta:335
+
+#### Presence of AT hook RGR / QGR
+HNS-like sequences are known to posses a so called AT-hook that allows the protein to bind to AT rich DNA sequence.
+Test if such AT hook is present in the cyano candidates.
+
+#### Structure analysis / dimerization prediction / ligand binding prediction
+This analysis allows to find out if a putative binding sites for nucleotide is present in the candidate sequences.
+
+
+
+
 
 
 
