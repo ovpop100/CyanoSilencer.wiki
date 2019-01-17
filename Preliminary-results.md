@@ -71,6 +71,14 @@ testMVAT_CyanoOnly.fasta:335
 HNS-like sequences are known to posses a so called AT-hook that allows the protein to bind to AT rich DNA sequence.
 Test if such AT hook is present in the cyano candidates.
 
+grep "QGR\|RGR" *_CyanoOnly.fasta |awk -F ':' '{print $1}' |sort -n |uniq -c
+
+     17 testHNS_CyanoOnly.fasta
+
+     17 testMVAT_CyanoOnly.fasta
+
+Candidates with putative AT-hook was found in 17 sequences of MvaT  / H-NS samples
+
 #### Structure analysis / dimerization prediction / ligand binding prediction
 This analysis allows to find out if a putative binding sites for nucleotide is present in the candidate sequences.
 
