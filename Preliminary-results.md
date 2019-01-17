@@ -71,7 +71,7 @@ testMVAT_CyanoOnly.fasta:335
 HNS-like sequences are known to posses a so called AT-hook that allows the protein to bind to AT rich DNA sequence.
 Test if such AT hook is present in the cyano candidates.
 
-grep "QGR\|RGR" *_CyanoOnly.fasta |awk -F ':' '{print $1}' |sort -n |uniq -c
+grep "QGR\\|RGR" *_CyanoOnly.fasta |awk -F ':' '{print $1}' |sort -n |uniq -c
 
      17 testHNS_CyanoOnly.fasta
 
